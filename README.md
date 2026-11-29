@@ -1,5 +1,8 @@
 # yeet
 
+[![Snyk Security](https://snyk.io/test/github/sohanmanju/yeet/badge.svg)](https://snyk.io/test/github/sohanmanju/yeet)
+[![Ruff](https://github.com/sohanmanju/yeet/actions/workflows/ci.yml/badge.svg?branch=master&job=lint)](https://github.com/sohanmanju/yeet/actions/workflows/ci.yml)
+
 Yeet is an interactive terminal tool for finding and safely removing files that take up disk space. It scans caches, stale projects, large files, build artifacts, installers, and—on macOS—Xcode data and leftovers from uninstalled apps.
 
 ![Yeet scanning system caches](docs/images/system-caches.png)
